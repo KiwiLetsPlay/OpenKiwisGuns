@@ -1,0 +1,562 @@
+[
+  {
+    "id": "TASK_1",
+    "priority": "CRITICAL",
+    "tags": [
+      "GUI"
+    ],
+    "description": "Main Menu Fix",
+    "status": "IN_PROGRESS",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 28,
+        "second": 40,
+        "nano": 923441500
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_2",
+    "priority": "LOW",
+    "tags": [
+      "Commands"
+    ],
+    "description": "Tab Complete",
+    "status": "TODO",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 29,
+        "second": 31,
+        "nano": 635146700
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_3",
+    "priority": "MEDIUM",
+    "tags": [
+      "Gun"
+    ],
+    "description": "G95A1",
+    "status": "TODO",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 30,
+        "second": 17,
+        "nano": 572576600
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_4",
+    "priority": "HIGH",
+    "tags": [
+      "Survival Update"
+    ],
+    "description": "Crafting Rezepte Hinzufügen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 30,
+        "second": 58,
+        "nano": 772186200
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_5",
+    "priority": "CRITICAL",
+    "tags": [
+      "Survival Update"
+    ],
+    "description": "Crafting Rezepte Config ",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 31,
+        "second": 36,
+        "nano": 303290100
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 11,
+        "nano": 902798100
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_6",
+    "priority": "HIGH",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Unnötige Klassen und Code Löschen",
+    "status": "IN_PROGRESS",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 32,
+        "second": 17,
+        "nano": 374863100
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_7",
+    "priority": "LOW",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Teams Entfernen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 32,
+        "second": 51,
+        "nano": 583498500
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_8",
+    "priority": "HIGH",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Configs Verbessern",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 33,
+        "second": 20,
+        "nano": 576424200
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 37,
+        "second": 39,
+        "nano": 7627700
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_9",
+    "priority": "HIGH",
+    "tags": [
+      "Survival Update"
+    ],
+    "description": "Armor Hinzfügen und Verbessern Universal",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 34,
+        "second": 5,
+        "nano": 616830800
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 19,
+        "nano": 576871200
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_10",
+    "priority": "LOW",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Battle Player Entfernen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 34,
+        "second": 20,
+        "nano": 196120600
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 13
+      },
+      "time": {
+        "hour": 14,
+        "minute": 33,
+        "second": 40,
+        "nano": 785305700
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_11",
+    "priority": "LOW",
+    "tags": [
+      "GUI",
+      "Struktur"
+    ],
+    "description": "Skull Creator Reaparieren",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 34,
+        "second": 41,
+        "nano": 952706900
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 16
+      },
+      "time": {
+        "hour": 17,
+        "minute": 12,
+        "second": 58,
+        "nano": 59451000
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_12",
+    "priority": "LOW",
+    "tags": [
+      "GUI"
+    ],
+    "description": "Waffen Menu Anpassen ",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 35,
+        "second": 55,
+        "nano": 227321800
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 23,
+        "nano": 425514800
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_13",
+    "priority": "HIGH",
+    "tags": [
+      "GUI",
+      "Struktur",
+      "Survival Update"
+    ],
+    "description": "Eigenes Ammo Menu",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 36,
+        "second": 14,
+        "nano": 545696200
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 28,
+        "nano": 476209100
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_14",
+    "priority": "CRITICAL",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Texturen Fixen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 36,
+        "second": 48,
+        "nano": 743837600
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 16
+      },
+      "time": {
+        "hour": 17,
+        "minute": 13,
+        "second": 3,
+        "nano": 952613000
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_15",
+    "priority": "HIGH",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Dev Modus Entfernen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 37,
+        "second": 25,
+        "nano": 829551700
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 31,
+        "nano": 923003000
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_16",
+    "priority": "HIGH",
+    "tags": [
+      "Survival Update"
+    ],
+    "description": "Merchant Spawn Ritual ",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 37,
+        "second": 58,
+        "nano": 468978700
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 17,
+        "second": 37,
+        "nano": 9529200
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_17",
+    "priority": "LOW",
+    "tags": [
+      "Survival Update"
+    ],
+    "description": "Merchant Spawn Rate",
+    "status": "TODO",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 38,
+        "second": 8,
+        "nano": 166280000
+      }
+    },
+    "isImported": false
+  },
+  {
+    "id": "TASK_18",
+    "priority": "CRITICAL",
+    "tags": [
+      "Struktur"
+    ],
+    "description": "Plugin YAML Anpassen",
+    "status": "DONE",
+    "date": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 12
+      },
+      "time": {
+        "hour": 19,
+        "minute": 41,
+        "second": 6,
+        "nano": 529836700
+      }
+    },
+    "finishDate": {
+      "date": {
+        "year": 2025,
+        "month": 6,
+        "day": 28
+      },
+      "time": {
+        "hour": 19,
+        "minute": 37,
+        "second": 33,
+        "nano": 949015800
+      }
+    },
+    "isImported": false
+  }
+]

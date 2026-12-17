@@ -1,0 +1,42 @@
+name: KiwisGuns
+version: 2.1.0
+website: https://kiwiletsplay.de
+author: KiwiLetsPlay
+libraries:
+prefix: KiwisGuns >>
+main: de.Kiwis.Main.main
+api-version: 1.21
+
+description: Adds realistic weapons of all kinds to the game with realistic behavior and 3D textures
+commands:
+  guns.ak:
+  guns.ak.bullet:
+  guns:
+  guns.remington:
+  guns.remington.bullet:
+  guns.hk:
+  guns.hk.bullet:
+  guns.mp7:
+  guns.mp7.bullet:
+  utils.zoom.fix:
+  guns.glock17:
+  guns.glock17.bullet:
+  explosiv.mk2:
+  explosiv.pma2:
+  explosiv.smoke:
+  FileUpdate:
+    aliases: fu
+  guns.famasf1:
+  guns.famasf1.bullet:
+  guns.rg6:
+  guns.rg6.bullet:
+  guns.vis100:
+  guns.vis100.bullet:
+  devmode:
+  devgun:
+  bookwiki:
+  kiwis.tex:
+  guns.recepies:
+  kiwis.merchant:
+
+
