@@ -34,7 +34,6 @@ import de.Kiwis.Guns.Nations.Germany.Guns.CMD.HK417_CMD;
 import de.Kiwis.Guns.Uitls.Guns_inv_open_CMD;
 import de.Kiwis.Guns.Config.ConfigUpdate;
 import de.Kiwis.Guns.Config.Permissions.CreatePermissions;
-import de.Kiwis.Main.Server.PluginReporter;
 import de.Kiwis.Survival.Merchant.VillagerSpawn;
 import de.Kiwis.Survival.rezepte.Blueprint.Ammo.*;
 import de.Kiwis.Survival.rezepte.Blueprint.Guns.*;
@@ -55,7 +54,6 @@ public class main extends JavaPlugin implements Listener {
     public static String ItemWebDisable = main.prefix + "This item/Command is under maintence" + "\n" + prefix + "https://kiwiletsplay.de/sites/kiwisguns/service/Gun-ListDEV.php";
     public static String Message = "Kiwi's Guns V2 Update";
     public static String Ver = Bukkit.getServer().getVersion();
-    private PluginReporter reporter;
 
 
 
@@ -97,22 +95,7 @@ public class main extends JavaPlugin implements Listener {
         }, 40L); // Verzögert um 1 Sekunde (20 Ticks)
 
 
-        reporter = new PluginReporter(this); // Plugin-Instanz übergeben
-        reporter.sendOnlinePing(); // Sofort Online-Ping senden
-        reporter.startKeepAlive(); // Keep-Alive-Mechanismus starten
 
-
-
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§f--------------------------------------------------------------------");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§fThis plugin collects the following data for support purposes:");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§f- Server IP address");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§f- Installed plugin version");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§f- Other technical diagnostics (if necessary)");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§eBy installing this plugin, you agree to this data collection.");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§aThe data is NOT shared with third parties.");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§aAccess is restricted to the plugin developers only.");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§7(Data is handled in accordance with applicable privacy laws.");
-        Bukkit.getServer().getConsoleSender().sendMessage(prefix + "§f--------------------------------------------------------------------");
 
         Bukkit.getServer().getConsoleSender().sendMessage(prefix + Message);
         Bukkit.getServer().getConsoleSender().sendMessage(" ,--^----------,--------,-----,-------^--,");
@@ -206,6 +189,5 @@ public class main extends JavaPlugin implements Listener {
     }
     @Override
     public void onDisable() {
-        reporter.sendOfflinePing(); // Beim Stoppen Offline-Ping senden
     }
 }
